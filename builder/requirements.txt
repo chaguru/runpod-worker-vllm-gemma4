@@ -1,0 +1,13 @@
+ray
+pandas
+pyarrow
+runpod
+huggingface-hub
+packaging
+typing-extensions>=4.8.0
+pydantic
+pydantic-settings
+hf-transfer
+bitsandbytes>=0.45.0
+kernels
+torch-c-dlpack-ext
